@@ -1,0 +1,6 @@
+{
+  "name": "FluentCraft — Studio d'Anglais Interactif",
+  "description": "Maîtrisez les temps verbaux, le vocabulaire et la conversation orale en anglais grâce à des exercices multi-niveaux, des réponses rapides et un coach vocal en direct.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
